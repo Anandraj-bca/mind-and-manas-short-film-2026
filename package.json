@@ -1,0 +1,9 @@
+{
+  "name": "lumiere-short-film-registration",
+  "version": "1.0.0",
+  "description": "Mind & Manas Short Film Competition 2026 Registration",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

@@ -1,0 +1,5 @@
+
+data/registrations.json
+node_modules/
+.env*
+.vercel/

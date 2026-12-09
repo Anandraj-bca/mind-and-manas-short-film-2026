@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mind &amp; Manas Short Film Competition 2026 – Registration</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+<header class="site-header">
+<div class="container nav-inner">
+<a href="#" class="brand">
+<div class="brand-logos">
+<img src="/assets/ncb-logo.jpg" alt="Narcotics Control Bureau (NCB) Emblem" class="brand-logo ncb-logo" />
+<img src="/assets/mind-manas-logo.png" alt="Mind &amp; Manas Logo" class="brand-logo mm-logo" />
+</div>
+<div class="brand-divider" aria-hidden="true"></div>
+<div class="brand-copy">
+<span class="brand-org">MIND &amp; MANAS</span>
+<small>An Initiative of the Narcotics Control Bureau (NCB)</small>
+</div>
+</a>
+<nav class="nav-links" aria-label="Main Navigation">
+<a href="#guidelines">Guidelines</a>
+<a href="#register">Register Team</a>
+</nav>
+<div class="nav-actions">
+<button type="button" class="btn btn-outline btn-sm" id="openTrackModalBtn">Track Registration</button>
+<a href="#register" class="btn btn-primary btn-sm">Register Now</a>
+</div>
+</div>
+</header>
+<main>
+<section class="hero hero-cinema">
+<div class="hero-media-layer" aria-hidden="true">
+<canvas id="cinemaBgCanvas" class="cinema-bg-canvas"></canvas>
+<video id="bgCinemaVideo" class="cinema-bg-video" autoplay muted loop playsinline>
+<source src="/assets/bg-video.mp4" type="video/mp4" />
+</video>
+<div class="hero-media-scrim"></div>
+</div>
+<button type="button" class="motion-toggle-btn" id="toggleMotionBtn" aria-pressed="true">
+<span class="motion-dot"></span>
+<span id="motionToggleLabel">Cinema Motion: On</span>
+</button>
+<div class="container hero-center-content">
+<div class="initiative-pill">
+<img src="/assets/ncb-logo.jpg" alt="NCB Emblem" class="initiative-crest" />
+<span>An Initiative of the <strong>Narcotics Control Bureau (NCB)</strong></span>
+</div>
+<h1>Mind &amp; Manas Short Film Competition 2026 – Registration</h1>
+<p class="hero-subtitle">Frame for Change – Student Short Film Challenge 2026</p>
+<p class="hero-tagline">Have a story to tell? Turn your creativity into a powerful message.</p>
+<p class="hero-desc">
+The Mind &amp; Manas Short Film Competition 2026 invites students to participate in a creative initiative promoting awareness about drug abuse prevention and healthy choices.
+</p>
+<p class="hero-note">
+Register your team using this form. The registered teams will receive further instructions regarding the short film creation and submission process.
+</p>
+<div class="hero-actions">
+<a href="#register" class="btn btn-gold btn-lg">Register Your Team →</a>
+<a href="#guidelines" class="btn btn-glass btn-lg">Read Competition Guidelines</a>
+</div>
+</div>
+</section>
+<section id="guidelines" class="section section-light">
+<div class="container">
+<div class="section-head">
+<div>
+<span class="section-kicker">COMPETITION BRIEF &amp; GUIDELINES</span>
+<h2>Before You Register Your Team</h2>
+</div>
+<div class="tab-pills" role="tablist">
+<button type="button" class="pill active" data-info-tab="tabTheme">Theme &amp; Eligibility</button>
+<button type="button" class="pill" data-info-tab="tabRules">Team &amp; Faculty Rules</button>
+<button type="button" class="pill" data-info-tab="tabNext">After Registration</button>
+</div>
+</div>
+<div id="tabTheme" class="info-panel active">
+<div class="info-cards-3">
+<article class="info-card">
+<span class="card-num">01</span>
+<h3>Core Theme</h3>
+<p>Stories must focus on promoting awareness about drug abuse prevention, resilience, peer support, and healthy choices among youth.</p>
+</article>
+<article class="info-card">
+<span class="card-num">02</span>
+<h3>Student Eligibility</h3>
+<p>Open to enrolled college and university students across undergraduate, postgraduate, and research programs with a valid institution affiliation.</p>
+</article>
+<article class="info-card">
+<span class="card-num">03</span>
+<h3>Creative Expression</h3>
+<p>Teams may prepare original narrative fiction, awareness drama, documentary, or animated short concepts once submission instructions arrive.</p>
+</article>
+</div>
+</div>
+<div id="tabRules" class="info-panel">
+<div class="info-cards-3">
+<article class="info-card">
+<span class="card-num">01</span>
+<h3>Team Composition (1–5 Students)</h3>
+<p>Register 1 Team Leader and up to 4 additional Team Members (maximum 5 students per team) from the participating institution.</p>
+</article>
+<article class="info-card">
+<span class="card-num">02</span>
+<h3>Faculty Coordinator Required</h3>
+<p>Every team must nominate a Faculty Coordinator with a valid designation, contact number, and institutional/official email address.</p>
+</article>
+<article class="info-card">
+<span class="card-num">03</span>
+<h3>Unique Team Pass via Email</h3>
+<p>Upon submission, your unique styled Team Pass is generated immediately and sent to the registered Team Leader’s email ID.</p>
+</article>
+</div>
+</div>
+<div id="tabNext" class="info-panel">
+<div class="info-cards-3" id="process">
+<article class="info-card">
+<span class="card-num">STEP 1</span>
+<h3>Complete Team Registration</h3>
+<p>Submit all 5 sections below to receive your unique Mind &amp; Manas Team Registration Pass immediately.</p>
+</article>
+<article class="info-card">
+<span class="card-num">STEP 2</span>
+<h3>Receive Creation Brief</h3>
+<p>Registered team leaders will receive official short film duration, technical format, and submission instructions.</p>
+</article>
+<article class="info-card">
+<span class="card-num">STEP 3</span>
+<h3>Produce &amp; Submit Film</h3>
+<p>Create your short film with guidance from your Faculty Coordinator and submit before the announced deadline.</p>
+</article>
+</div>
+</div>
+</div>
+</section>
+<section id="register" class="section">
+<div class="container">
+<div class="section-head">
+<div>
+<span class="section-kicker">OFFICIAL REGISTRATION STUDIO</span>
+<h2>Register Your Team</h2>
+</div>
+<div class="mode-controls">
+<button type="button" class="btn btn-outline btn-sm" id="toggleViewModeBtn">View All Sections</button>
+<button type="button" class="btn btn-ghost btn-sm" id="fillSampleBtn">Fill Sample Data</button>
+</div>
+</div>
+<div class="studio-grid" id="studioGrid">
+<div class="form-shell">
+<div class="stepper" id="stepperNav" role="tablist" aria-label="Registration Form Sections">
+<button type="button" class="step-tab active" data-step="1">
+<span class="step-badge">1</span>
+<span class="step-text"><small>Section 1</small><strong>Institution</strong></span>
+</button>
+<button type="button" class="step-tab" data-step="2">
+<span class="step-badge">2</span>
+<span class="step-text"><small>Section 2</small><strong>Leader</strong></span>
+</button>
+<button type="button" class="step-tab" data-step="3">
+<span class="step-badge">3</span>
+<span class="step-text"><small>Section 3</small><strong>Members</strong></span>
+</button>
+<button type="button" class="step-tab" data-step="4">
+<span class="step-badge">4</span>
+<span class="step-text"><small>Section 4</small><strong>Faculty</strong></span>
+</button>
+<button type="button" class="step-tab" data-step="5">
+<span class="step-badge">5</span>
+<span class="step-text"><small>Section 5</small><strong>Confirm</strong></span>
+</button>
+</div>
+<form id="registrationForm" novalidate>
+<fieldset class="form-section active" data-step="1">
+<legend class="section-banner">
+<span>Section 1 – Institution details</span>
+<small>Tell us about your college or institution</small>
+</legend>
+<div class="fields-grid">
+<div class="field span-2">
+<label for="collegeName">1. Name of College / Institution <span class="req">*</span></label>
+<input type="text" id="collegeName" name="collegeName" placeholder="Enter full name of your college or institution" required />
+</div>
+<div class="field">
+<label for="district">2. District <span class="req">*</span></label>
+<select id="district" name="district" required>
+<option value="">Select District</option>
+</select>
+</div>
+<div class="field">
+<label for="department">3. Department <span class="req">*</span></label>
+<input type="text" id="department" name="department" placeholder="e.g. Visual Communication, Computer Science" required />
+</div>
+<div class="field span-2">
+<label for="institutionAddress">4. Institution Address <span class="req">*</span></label>
+<textarea id="institutionAddress" name="institutionAddress" rows="3" placeholder="Enter complete campus / institution postal address" required></textarea>
+</div>
+</div>
+</fieldset>
+<fieldset class="form-section" data-step="2">
+<legend class="section-banner">
+<span>Section 2 – Team leader details</span>
+<small>Your unique styled pass &amp; instructions will be emailed here</small>
+</legend>
+<div class="fields-grid">
+<div class="field">
+<label for="leaderName">1. Team Leader Name <span class="req">*</span></label>
+<input type="text" id="leaderName" name="leaderName" placeholder="Full name of the Team Leader" required />
+</div>
+<div class="field">
+<label for="leaderMobile">2. Mobile Number <span class="req">*</span></label>
+<input type="tel" id="leaderMobile" name="leaderMobile" placeholder="10-digit mobile number" required />
+</div>
+<div class="field">
+<label for="leaderEmail">3. Email Address <span class="req">*</span></label>
+<input type="email" id="leaderEmail" name="leaderEmail" placeholder="teamleader@college.edu" required />
+</div>
+<div class="field">
+<label for="yearOfStudy">4. Year of Study <span class="req">*</span></label>
+<select id="yearOfStudy" name="yearOfStudy" required>
+<option value="">Select Year of Study</option>
+</select>
+</div>
+</div>
+</fieldset>
+<fieldset class="form-section" data-step="3">
+<legend class="section-banner">
+<span>Section 3 – Team member details</span>
+<small>Select your total team size (including the Team Leader)</small>
+</legend>
+<div class="fields-grid">
+<div class="field span-2">
+<label for="teamSize">1. Number of Students in the Team <span class="req">*</span></label>
+<select id="teamSize" name="teamSize" required>
+<option value="1">1 Student (Team Leader only)</option>
+<option value="2">2 Students (Team Leader + 1 Member)</option>
+<option value="3" selected>3 Students (Team Leader + 2 Members)</option>
+<option value="4">4 Students (Team Leader + 3 Members)</option>
+<option value="5">5 Students (Team Leader + 4 Members)</option>
+</select>
+</div>
+<div class="field member-field" data-member="2">
+<label for="member2">2. Team Member 2 – Name <span class="req">*</span></label>
+<input type="text" id="member2" name="member2" placeholder="Full name of Team Member 2" />
+</div>
+<div class="field member-field" data-member="3">
+<label for="member3">3. Team Member 3 – Name <span class="req">*</span></label>
+<input type="text" id="member3" name="member3" placeholder="Full name of Team Member 3" />
+</div>
+<div class="field member-field" data-member="4">
+<label for="member4">4. Team Member 4 – Name <span class="req">*</span></label>
+<input type="text" id="member4" name="member4" placeholder="Full name of Team Member 4" />
+</div>
+<div class="field member-field" data-member="5">
+<label for="member5">5. Team Member 5 – Name <span class="req">*</span></label>
+<input type="text" id="member5" name="member5" placeholder="Full name of Team Member 5" />
+</div>
+</div>
+<div class="team-solo-note" id="teamSoloNote" hidden>
+You selected <strong>1 Student</strong>. Your Team Leader is the sole participant — no additional member names are needed.
+</div>
+</fieldset>
+<fieldset class="form-section" data-step="4">
+<legend class="section-banner">
+<span>Section 4 – Faculty coordinator details</span>
+<small>Institutional mentor / faculty point of contact</small>
+</legend>
+<div class="fields-grid">
+<div class="field">
+<label for="facultyName">1. Faculty Coordinator Name <span class="req">*</span></label>
+<input type="text" id="facultyName" name="facultyName" placeholder="e.g. Dr. S. Ramesh" required />
+</div>
+<div class="field">
+<label for="facultyDesignation">2. Designation <span class="req">*</span></label>
+<input type="text" id="facultyDesignation" name="facultyDesignation" placeholder="e.g. Assistant Professor, HOD" required />
+</div>
+<div class="field">
+<label for="facultyContact">3. Contact Number <span class="req">*</span></label>
+<input type="tel" id="facultyContact" name="facultyContact" placeholder="10-digit contact number" required />
+</div>
+<div class="field">
+<label for="facultyEmail">4. Email Address <span class="req">*</span></label>
+<input type="email" id="facultyEmail" name="facultyEmail" placeholder="faculty@college.edu" required />
+</div>
+</div>
+</fieldset>
+<fieldset class="form-section" data-step="5">
+<legend class="section-banner">
+<span>Section 5 – Confirmation</span>
+<small>Review your entry and confirm declarations</small>
+</legend>
+<div class="review-summary-card" id="reviewSummaryCard"></div>
+<div class="yesno-stack">
+<div class="yesno-card">
+<div class="yesno-question">
+<strong>1. Have you read and understood the competition guidelines? <span class="req">*</span></strong>
+<button type="button" class="inline-link-btn" id="openGuidelinesModalBtn">View Guidelines Summary</button>
+</div>
+<div class="yesno-options" role="radiogroup" aria-label="Have you read and understood the competition guidelines?">
+<label class="yn-pill">
+<input type="radio" name="readGuidelines" value="Yes" />
+<span>Yes</span>
+</label>
+<label class="yn-pill">
+<input type="radio" name="readGuidelines" value="No" />
+<span>No</span>
+</label>
+</div>
+</div>
+<div class="yesno-card">
+<div class="yesno-question">
+<strong>2. Do you confirm that the information provided is accurate? <span class="req">*</span></strong>
+</div>
+<div class="yesno-options" role="radiogroup" aria-label="Do you confirm that the information provided is accurate?">
+<label class="yn-pill">
+<input type="radio" name="confirmAccurate" value="Yes" />
+<span>Yes</span>
+</label>
+<label class="yn-pill">
+<input type="radio" name="confirmAccurate" value="No" />
+<span>No</span>
+</label>
+</div>
+</div>
+</div>
+</fieldset>
+<div class="form-error" id="formError" role="alert" hidden></div>
+<div class="form-footer" id="wizardFooter">
+<button type="button" class="btn btn-outline" id="prevStepBtn" disabled>← Previous Section</button>
+<div class="footer-right">
+<span class="step-status" id="stepStatusText">Section 1 of 5</span>
+<button type="button" class="btn btn-primary" id="nextStepBtn">Next Section →</button>
+<button type="submit" class="btn btn-primary" id="submitBtn" hidden>Submit &amp; Generate Pass</button>
+</div>
+</div>
+</form>
+<div class="confirmation-panel" id="confirmationPanel" hidden>
+<div class="confirm-logos">
+<img src="/assets/ncb-logo.jpg" alt="Narcotics Control Bureau (NCB)" class="confirm-logo-img" />
+<div class="confirm-icon">✓</div>
+<img src="/assets/mind-manas-logo.png" alt="Mind &amp; Manas" class="confirm-logo-img" />
+</div>
+<span class="confirm-kicker">MIND &amp; MANAS &middot; NARCOTICS CONTROL BUREAU (NCB)</span>
+<h3>Thank you for registering for the Mind &amp; Manas Short Film Competition 2026.</h3>
+<p class="confirm-lead">
+Your team registration has been received successfully. Further instructions regarding the competition and short film submission will be communicated to the registered team leader.
+</p>
+<p class="confirm-stay">Stay connected with Mind &amp; Manas for updates.</p>
+<div class="delivery-badges" id="deliveryBadges"></div>
+<div class="reg-id-ticket">
+<div>
+<small>TEAM REGISTRATION ID</small>
+<strong class="mono" id="confirmRegId">MM-2026-0000</strong>
+</div>
+<button type="button" class="btn btn-outline btn-sm" id="copyRegIdBtn">Copy ID</button>
+</div>
+<div class="confirm-details-grid" id="confirmDetailsGrid"></div>
+<div class="confirm-actions">
+<button type="button" class="btn btn-primary" id="downloadPassBtn">Download Unique Pass (PNG)</button>
+<button type="button" class="btn btn-outline" id="printSlipBtn">Print Pass</button>
+<button type="button" class="btn btn-outline" id="openInTrackerBtn">Verify in Tracker</button>
+<button type="button" class="btn btn-ghost" id="registerAnotherBtn">Register Another Team</button>
+</div>
+</div>
+</div>
+<aside class="live-pass-studio" aria-label="Interactive Live Team Pass">
+<div class="studio-toolbar">
+<div class="studio-status">
+<span class="live-dot"></span>
+<span>LIVE PASS STUDIO</span>
+</div>
+<div class="completion-pill">
+<span id="passProgressText">0% Ready</span>
+</div>
+</div>
+<div class="progress-track">
+<div class="progress-fill" id="passProgressFill" style="width:0%"></div>
+</div>
+<div class="pass-3d-scene" id="passScene">
+<div class="pass-3d-card theme-royal" id="livePassCard">
+<div class="pass-face pass-front">
+<div class="pass-glare" id="passGlare"></div>
+<button type="button" class="slate-clapper-bar interactive-clap" id="clapperBtn" title="Click to clap slate!">
+<span class="clap-hint">MIND &amp; MANAS · 2026</span>
+</button>
+<div class="slate-header-row">
+<div class="pass-crests">
+<img src="/assets/ncb-logo.jpg" alt="NCB" />
+<img src="/assets/mind-manas-logo.png" alt="Mind &amp; Manas" />
+</div>
+<span class="mono slate-id" id="previewRegId">MM-2026-DRAFT</span>
+</div>
+<div class="slate-main">
+<div class="slate-theme-pill" id="passBadgeLabel">OFFICIAL TEAM PASS PREVIEW</div>
+<h2 id="previewCollege">Your College / Institution</h2>
+<p class="slate-dept" id="previewDeptDistrict">Department &middot; District</p>
+<div class="slate-details-grid">
+<div>
+<small>TEAM LEADER</small>
+<strong id="previewLeader">—</strong>
+</div>
+<div>
+<small>YEAR OF STUDY</small>
+<strong id="previewYear">—</strong>
+</div>
+<div>
+<small>TEAM SIZE</small>
+<strong id="previewTeamSize">3 Students</strong>
+</div>
+<div>
+<small>FACULTY COORDINATOR</small>
+<strong id="previewFaculty">—</strong>
+</div>
+</div>
+<div class="slate-roster">
+<small>LIVE TEAM ROSTER</small>
+<div class="roster-chips" id="previewRosterChips">
+<span class="roster-chip muted">Start typing to populate pass</span>
+</div>
+</div>
+</div>
+</div>
+<div class="pass-face pass-back">
+<div class="pass-back-head">
+<div>
+<small>PASS VERIFICATION</small>
+<strong class="mono" id="backRegId">MM-2026-DRAFT</strong>
+</div>
+<span class="pass-style-tag" id="backStyleTag">Royal NCB Crest</span>
+</div>
+<div class="pass-qr-row">
+<div class="qr-box" id="liveQrBox"></div>
+<div class="qr-meta">
+<strong>Mind &amp; Manas 2026</strong>
+<p>An Initiative of the Narcotics Control Bureau (NCB)</p>
+<small id="backEmailPreview">Pass email: Pending leader email</small>
+</div>
+</div>
+<div class="back-info-list">
+<div><small>INSTITUTION ADDRESS</small><strong id="backAddress">—</strong></div>
+<div><small>FACULTY CONTACT</small><strong id="backFacultyContact">—</strong></div>
+<div><small>FULL ROSTER</small><strong id="backFullRoster">—</strong></div>
+</div>
+</div>
+</div>
+</div>
+<div class="pass-controls-card">
+<div class="style-picker-row">
+<span class="ctrl-label">Unique Pass Style</span>
+<div class="style-swatches" id="passThemePicker" role="radiogroup" aria-label="Select Unique Pass Style">
+<button type="button" class="style-swatch active" data-theme="royal" title="Royal NCB Crest" style="--sw1:#1e1b4b; --sw2:#f59e0b;"></button>
+<button type="button" class="style-swatch" data-theme="gold" title="Cinema Gold" style="--sw1:#1c1917; --sw2:#fbbf24;"></button>
+<button type="button" class="style-swatch" data-theme="emerald" title="Healthy Choices Emerald" style="--sw1:#064e3b; --sw2:#34d399;"></button>
+<button type="button" class="style-swatch" data-theme="violet" title="Mind & Manas Violet" style="--sw1:#2e1065; --sw2:#c084fc;"></button>
+</div>
+</div>
+<div class="pass-action-row">
+<button type="button" class="btn btn-outline btn-sm" id="flipPassBtn" style="flex:1;">↻ Flip Pass (QR &amp; Roster)</button>
+<button type="button" class="btn btn-ghost btn-sm" id="previewDownloadBtn" title="Download live pass preview">⬇ PNG</button>
+</div>
+</div>
+</aside>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container footer-inner">
+<div class="footer-brand">
+<strong>Mind &amp; Manas Short Film Competition 2026</strong>
+<p>An Initiative of the Narcotics Control Bureau (NCB) &middot; Drug Abuse Prevention &amp; Healthy Choices</p>
+</div>
+<div class="footer-links">
+<a href="#guidelines">Guidelines</a>
+<a href="#register">Register</a>
+<button type="button" class="inline-link-btn" id="footerTrackBtn">Track Registration</button>
+</div>
+</div>
+</footer>
+<div class="modal-backdrop" id="guidelinesModal" hidden>
+<div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="guidelinesModalTitle">
+<div class="modal-head">
+<div>
+<span class="section-kicker">MIND &amp; MANAS 2026</span>
+<h3 id="guidelinesModalTitle">Competition Guidelines Summary</h3>
+</div>
+<button type="button" class="icon-close" id="closeGuidelinesBtn" aria-label="Close">✕</button>
+</div>
+<ul class="guidelines-list">
+<li><strong>Theme:</strong> Films must promote awareness about drug abuse prevention and healthy choices.</li>
+<li><strong>Eligibility:</strong> Participating teams must consist of 1 to 5 students currently enrolled in a college or institution.</li>
+<li><strong>Faculty Mentor:</strong> Each team must list a verified Faculty Coordinator from their institution.</li>
+<li><strong>Unique Pass &amp; Updates:</strong> Registered Team Leaders receive their unique styled Team Pass via email along with submission instructions.</li>
+</ul>
+<div style="text-align:right; margin-top:1.25rem;">
+<button type="button" class="btn btn-primary btn-sm" id="ackGuidelinesBtn">Got It</button>
+</div>
+</div>
+</div>
+<div class="modal-backdrop" id="trackModal" hidden>
+<div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="trackModalTitle">
+<div class="modal-head">
+<div>
+<span class="section-kicker">REGISTRATION LOOKUP</span>
+<h3 id="trackModalTitle">Track Your Team Registration</h3>
+</div>
+<button type="button" class="icon-close" id="closeTrackModalBtn" aria-label="Close">✕</button>
+</div>
+<form id="trackForm" class="track-search-row">
+<input type="text" id="trackQueryInput" placeholder="Enter Registration ID (e.g. MM-2026-1234), Email, or Mobile" required />
+<button type="submit" class="btn btn-primary">Search</button>
+</form>
+<div id="trackResult" class="track-result"></div>
+<div class="recent-wrap">
+<h4>Recently Registered Teams</h4>
+<div id="recentList" class="recent-list"></div>
+</div>
+</div>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>
